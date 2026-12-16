@@ -3,7 +3,7 @@
 39 units of one V1 recording from Cris Niell's lab (session 050726_J797RT, 51.8 minutes), with the mouse's gaze
 shifts, compensatory movements, sniffing, head rotation and running speed, drawn as a raster and played as music in the
 browser: every spike plays one note, every inhalation a drum note, every gaze shift a hand clap and every compensatory
-movement a closed hi-hat. The eye camera's video plays above the lanes (540 x 360, 59.9443 frames a second, 88 MB; its frames are on the recording's clock by a straight line through the file's eye frame times, to within 13 ms). It is the ViSoND midimatrix (https://github.com/Smear-Lab/ViSoND) played note for
+movement a closed hi-hat. The video of the three cameras, eye, world and overhead, side by side from left to right, plays above the lanes (1040 x 240, 59.9443 frames a second, 88 MB). The eye camera's frames are on the recording's clock by a straight line through the file's eye frame times, to within 13 ms; the file does not time the world and overhead cameras, so their lines are estimates (from picture motion against head rotation, and from the overhead camera's own running speed). It is the ViSoND midimatrix (https://github.com/Smear-Lab/ViSoND) played note for
 note by a SoundFont player.
 
 **Open it:** https://mattsmear.github.io/browser_visond_gaze_sniff/ in Chrome or Firefox, and press **Play**. The first Play downloads the instrument file
@@ -11,7 +11,7 @@ note by a SoundFont player.
 
 ## What is on the page
 
-The eye camera's video is at the top. Under it, the lanes: the sniff signal (arbitrary units); the sniffs per second (one mark per inhalation, at its
+The video is at the top: the eye, world and overhead cameras, left to right. Under it, the lanes: the sniff signal (arbitrary units); the sniffs per second (one mark per inhalation, at its
 time, in the row of its sniff rate, fastest on top); head rotation (deg/s, signed); running speed (cm/s); the gaze shifts
 (423, left and right together, one mark each); the compensatory movements (1,451, likewise). Then the units, one
 row each, in 3 groups, one for each recording shank (shank 2: 1 unit; shank 3: 14 units; shank 4: 24 units). Within a shank the unit with the
@@ -42,8 +42,8 @@ fall before time 0 are left out. Each spike is drawn and played; nothing else is
   `viewer.js` and `traces.js`). That repository has no license file.
 - `data/`: the session, in the viewer's file format (spike times, one row per unit, the sniff, head rotation and running
   speed signals), and `player.json` (the groups, instruments and pitches).
-- `video/`: the eye camera's video, scaled to 540 x 360 and compressed, shown above the lanes. The world and
-  overhead cameras are not on this site.
+- `video/`: the eye, world and overhead cameras' video side by side, each scaled down (1040 x 240 in all) and
+  compressed, shown above the lanes.
 - `soundfont/`: **FluidR3_GM** by Frank Wen, MIT license (`soundfont/FluidR3_GM-copyright.txt`).
   The file is stored in 4 parts because GitHub refuses files over 100 MB. The page joins
   them and checks the length and the SHA-256 (`74594e8f4250680adf590507a306655a299935343583256f3b722c48a1bc1cb0`) before using it.
