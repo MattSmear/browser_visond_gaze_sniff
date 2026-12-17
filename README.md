@@ -21,8 +21,9 @@ here. Each unit's colors run from its own 5th percentile firing rate (lightest) 
 ## What you see and hear
 
 - The page opens with shank 2 on the Yamaha Grand Piano, shank 3 on the Dulcimer, shank 4 on the Vibraphone, 15 notes shared in all.
-- **Sound settings**, Sniffs, Instrument: the General MIDI instruments, then the 94 808s of the Free 808 Producer Kit (a
-  sniff plays one at its note's pitch, to its end). A MIDI file leaves them out.
+- The sniffs open on the 808 `808_Classic_C2` from the lowest note C0 (**Sound settings**, Sniffs, Instrument: the General MIDI
+  instruments, then the 94 808s of the Free 808 Producer Kit; a sniff plays one at its note's pitch, to its end). A MIDI
+  file leaves them out.
 - **Play**, or the space bar: the picture scrolls under a line. **Speed** sets how fast, compared with real time.
   **Sound settings** changes volume, scale, key, how many notes the units share, the lowest note, an instrument for each
   track and for the sniffs, and how long the notes ring.
